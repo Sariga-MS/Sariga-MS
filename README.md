@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**Sariga-MS/Sariga-MS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Sariga**, a second-year **Bachelor of Computer Applications (BCA)** student passionate about technology and software development. I enjoy learning new programming languages, exploring web development, and building projects that help me improve my skills.
 
-Here are some ideas to get you started:
+* 🔭 I’m currently working on improving my programming and web development skills.
+* 🌱 I’m currently learning Python, Java, Data Structures, and modern web technologies.
+* 👯 I’m looking to collaborate on beginner-friendly open-source and student projects.
+* 🤔 I’m looking for help with advanced programming concepts and real-world project development.
+* 💬 Ask me about Python, C, HTML, CSS, and student life in BCA.
+* 📫 How to reach me: [sarigams2007@gmail.com]
+* 😄 Pronouns: She/Her
+* ⚡ Fun fact: I love solving coding challenges and discovering new tech tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+
+* Programming: C, Python, Java
+* Web Development: HTML, CSS, JavaScript
+* Database: MySQL
+* Tools: Git, GitHub, VS Code
+
+### 🎯 Goals
+
+* Build impactful software projects
+* Contribute to open-source communities
+* Continuously learn and grow as a developer
+
+Thanks for visiting my profile! 😊
